@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-gray-950 text-white; }
+.btn { @apply px-4 py-2 rounded-lg font-semibold transition; }
+.btn-primary { @apply bg-blue-500 hover:bg-blue-600; }
+.card { @apply bg-gray-900 rounded-xl shadow-lg; }
+.input { @apply w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-blue-400; }
+.link { @apply text-blue-400 hover:underline; }
+.badge { @apply inline-block px-2 py-1 rounded text-xs font-medium; }
